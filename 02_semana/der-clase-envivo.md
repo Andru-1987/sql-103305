@@ -56,6 +56,4 @@ CREATE TABLE prestamos (
         FOREIGN KEY (idlibros) REFERENCES libros (idlibros)
         ON UPDATE CASCADE ON DELETE RESTRICT
 );
-```[cite: 1]
-
 ```
